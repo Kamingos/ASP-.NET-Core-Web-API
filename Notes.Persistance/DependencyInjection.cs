@@ -9,9 +9,9 @@ namespace Notes.Persistance
     {
         public static IServiceCollection AddPersistence(
             this IServiceCollection services,
-            // с .NET автоматически инъектится, тут как я понял можно получить доступ
-            // ко всем конфигурациям
-            IConfiguration configuration) 
+            // с .NET автоматически инъектится.
+            // тут как я понял можно получить доступ ко всем конфигурациям
+            IConfiguration configuration)
         {
             
             var connectionString = configuration["DBConnection"];

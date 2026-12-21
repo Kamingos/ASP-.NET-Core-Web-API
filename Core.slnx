@@ -9,6 +9,9 @@
   <Folder Name="/Presentation/">
     <Project Path="NotesWebApi/NotesWebApi.csproj" Id="49b52cec-902c-4389-aba1-f3dc96cc54ae" />
   </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
   <Folder Name="/Tests/" />
   <Project Path="docker-compose.dcproj">
     <Build />
