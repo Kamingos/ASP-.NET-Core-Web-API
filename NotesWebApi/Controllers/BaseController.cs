@@ -7,7 +7,7 @@ namespace NotesWebApi.Controllers
 {
     [ApiController]
     [Route("api/[controller]/[action]")]
-    internal abstract class BaseController : ControllerBase
+    public abstract class BaseController : ControllerBase
     {
         // Новый синтаксис с "field" заменяет старый способ с приватным полем _field.
         // Тут приватное поле создаётся автоматически. круто 💯💯💯
@@ -17,6 +17,5 @@ namespace NotesWebApi.Controllers
         protected Guid UserID => User.Identity.IsAuthenticated
             ? Guid.Parse(User.FindFirst(type: ClaimTypes.NameIdentifier).Value)
             : Guid.Empty;
-
     }
 }
